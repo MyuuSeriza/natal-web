@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kado Natal untukmu</title>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="salju" aria-hidden="true"></div>
+<main id="layar-kado" class="layar">
+  <h1>Ada kado untukmu</h1>
+  <button id="kado" aria-label="Buka kado">
+    <canvas id="badan" width="256" height="256"></canvas>
+    <canvas id="tutup" width="256" height="256"></canvas>
+  </button>
+  <p>Ketuk kado untuk membukanya</p>
+</main>
+<section id="layar-ruang" class="layar" hidden>
+  <h2 tabindex="-1">Selamat Natal!</h2>
+  <canvas id="ruang" role="img" aria-label="Ruangan dengan pohon Natal di tengah, perapian, dan kursi"></canvas>
+  <button class="hadiah" id="hadiah-1" aria-label="Buka kado 1"></button>
+  <button class="hadiah" id="hadiah-2" aria-label="Buka kado 2"></button>
+  <button class="hadiah" id="hadiah-3" aria-label="Buka kado 3"></button>
+  <button id="surat" aria-label="Buka surat"></button>
+  <button id="ulang">Tutup kado lagi</button>
+</section>
+<section id="layar-lain" class="layar" hidden>
+  <h2 id="judul-lain"></h2>
+  <canvas id="lain"></canvas>
+  <button id="pintu" hidden></button>
+  <button id="minuman" aria-label="Ambil es coklat" hidden></button>
+  <div id="gelembung" hidden></div>
+  <button id="berdiri" hidden>Berdiri</button>
+  <button id="ulang-lain">Tutup kado lagi</button>
+</section>
+<nav id="navigasi" hidden>
+  <button id="kiri" aria-label="Halaman sebelah kiri">◀</button>
+  <button id="kanan" aria-label="Halaman sebelah kanan">▶</button>
+</nav>
+<dialog id="jendela" aria-labelledby="judul"></dialog>
+<script src="gambar/penjelasan.js"></script>
+<script src="js/popup.js"></script>
+<script src="js/foto.js"></script>
+<script src="js/pixel.js"></script>
+<script src="js/kado.js"></script>
+<script src="js/ruang.js"></script>
+<script src="js/script.js"></script>
+<script src="js/hadiah.js"></script>
+<script src="js/taman.js"></script>
+<script src="js/halaman.js"></script>
+</body>
+</html>

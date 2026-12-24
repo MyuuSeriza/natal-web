@@ -1,0 +1,8 @@
+{
+  "name": "natal-web",
+  "private": true,
+  "scripts": {
+    "start": "node server/server.js",
+    "deploy": "npx vercel --prod"
+  }
+}
